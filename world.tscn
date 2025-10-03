@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://bxlpcc82qn5d2"]
+
+[ext_resource type="Script" uid="uid://lsv4fudklvn0" path="res://world.gd" id="1_f3sb7"]
+[ext_resource type="Script" uid="uid://b5kq5apoqkrvu" path="res://free_camera.gd" id="2_fj7yv"]
+
+[node name="World" type="Node3D"]
+script = ExtResource("1_f3sb7")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.70710677, 0.70710677, 0, -0.6123724, 0.6123724, 0.5, 0.35355338, -0.35355338, 0.8660254, 20, 20, 20)
+script = ExtResource("2_fj7yv")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.8660254, 0.35355338, -0.35355338, 0, 0.70710677, 0.70710677, 0.5, -0.6123724, 0.6123724, 0, 0, 0)
+
+[node name="FreeCamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15, 0)
+script = ExtResource("2_fj7yv")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="NoisePreview" type="Sprite2D" parent="UI"]
